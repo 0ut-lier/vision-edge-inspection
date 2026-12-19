@@ -1,0 +1,4 @@
+"""Quantized Vision Edge Inspection Microservice."""
+
+__all__ = ["__version__"]
+__version__ = "0.1.0"

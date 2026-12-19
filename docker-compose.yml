@@ -1,0 +1,7 @@
+services:
+  vision-edge-api:
+    build: .
+    ports:
+      - "5000:5000"
+    environment:
+      VISION_ARTIFACT_DIR: /app/artifacts

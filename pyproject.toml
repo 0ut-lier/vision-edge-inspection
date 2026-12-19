@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=69.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vision-edge-inspection"
+version = "0.1.0"
+description = "Quantized Computer Vision defect inspection microservice (PyTorch, TensorFlow parity, ONNX FP32/INT8, Grad-CAM, Flask)"
+requires-python = ">=3.11"
+dependencies = [
+    "flask>=3.1.0",
+    "gunicorn>=23.0.0",
+    "numpy>=1.26.0",
+    "pillow>=10.4.0",
+    "onnx>=1.17.0",
+    "onnxruntime>=1.20.0",
+    "scikit-learn>=1.5.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3.0",
+]
+tf = [
+    "tensorflow-cpu>=2.17.0",
+    "tf2onnx>=1.16.1",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
